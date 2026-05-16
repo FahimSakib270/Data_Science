@@ -25,3 +25,6 @@ print({1,2,3,4,5})
 
 #dictionary
 print({"name":"fahim", "age":20, "city":"dhaka"})
+
+#type function
+print(type(True))
